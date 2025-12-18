@@ -33,3 +33,6 @@ def root():
 # Include routers
 app.include_router(routers.activities.router)
 app.include_router(routers.auth.router)
+app.include_router(routers.users.router)    
+app.include_router(routers.signup.router)
+app.include_router(routers.admin.router)
